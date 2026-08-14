@@ -40,6 +40,7 @@ class ForgotPasswordActivity : ComponentActivity() {
 
         enableEdgeToEdge()
 
+
         setContent {
 
             ForgotPasswordScreen(forgotPasswordViewModel)
